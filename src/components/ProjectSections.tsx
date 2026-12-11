@@ -123,9 +123,15 @@ function ResearchArtwork({ kind }: { kind: ResearchVisualKind }) {
       ) : kind === "solar" ? (
         <svg viewBox="0 0 360 160" fill="none">
           <circle className="artwork-sun" cx="100" cy="56" r="22" />
-          <path className="artwork-line" d="M100 20v-8m0 88v-8M64 56h-9m99 0h-9M75 31l-7-7m64 64-7-7m0-50 7-7m-64 64 7-7" />
+          <path
+            className="artwork-line"
+            d="M100 20v-8m0 88v-8M64 56h-9m99 0h-9M75 31l-7-7m64 64-7-7m0-50 7-7m-64 64 7-7"
+          />
           <path className="artwork-panel" d="m102 91 161-16 28 57-165 15-24-56Z" />
-          <path className="artwork-grid" d="m137 87 22 55m24-58 21 55m24-58 20 55M112 110l163-16m-151 39 164-16" />
+          <path
+            className="artwork-grid"
+            d="m137 87 22 55m24-58 21 55m24-58 20 55M112 110l163-16m-151 39 164-16"
+          />
           <path className="artwork-line" d="m130 64 137 13" strokeLinecap="round" />
           <path className="artwork-brush" d="m201 58 76 8-5 12-76-8z" />
           <path className="artwork-line" d="m219 78-18 25" strokeLinecap="round" />
@@ -137,12 +143,23 @@ function ResearchArtwork({ kind }: { kind: ResearchVisualKind }) {
           <path className="artwork-filmstrip" d="M70 38h220v83H70z" />
           <path className="artwork-film-perforation" d="M82 38v83m196-83v83" />
           <rect className="artwork-frame" x="96" y="52" width="48" height="54" rx="5" />
-          <rect className="artwork-frame artwork-frame-accent" x="156" y="52" width="48" height="54" rx="5" />
+          <rect
+            className="artwork-frame artwork-frame-accent"
+            x="156"
+            y="52"
+            width="48"
+            height="54"
+            rx="5"
+          />
           <rect className="artwork-frame" x="216" y="52" width="48" height="54" rx="5" />
           <circle className="artwork-play" cx="180" cy="79" r="13" />
           <path className="artwork-play-mark" d="m177 72 10 7-10 7z" />
           <path className="artwork-line" d="M85 137h190" strokeLinecap="round" />
-          <path className="artwork-wave" d="M103 137v-5m14 5v-10m14 10v-7m14 7v-14m14 14v-5m14 5v-10m14 10v-7m14 7v-15m14 15v-6m14 6v-11m14 11v-7" strokeLinecap="round" />
+          <path
+            className="artwork-wave"
+            d="M103 137v-5m14 5v-10m14 10v-7m14 7v-14m14 14v-5m14 5v-10m14 10v-7m14 7v-15m14 15v-6m14 6v-11m14 11v-7"
+            strokeLinecap="round"
+          />
           <circle className="artwork-spark" cx="301" cy="48" r="3" />
         </svg>
       )}
@@ -353,7 +370,7 @@ export function ProjectSections() {
 
   return (
     <>
-      <section className="projects-introduction section" id="projects" data-reveal>
+      <section className="projects-introduction section" id="work" data-reveal>
         <div className="section-header">
           <div>
             <p className="eyebrow">

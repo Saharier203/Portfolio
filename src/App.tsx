@@ -2,10 +2,12 @@ import { useEffect } from "react";
 import Lenis from "lenis";
 import "lenis/dist/lenis.css";
 import { HeroComposition } from "./components/HeroComposition";
+import { LiveProjects } from "./components/LiveProjects";
 import { ProjectSections } from "./components/ProjectSections";
 import { ContactSection } from "./components/ContactSection";
+import { InfoWindow } from "./components/InfoWindow";
 import { FYDPProjectPage } from "./components/FYDPProjectPage";
-import { Arrow, PortfolioMark, PortraitPlaceholder } from "./components/Shared";
+import { Arrow, PortfolioMark } from "./components/Shared";
 import { profile, skills } from "./data/portfolio";
 
 export default function App() {
@@ -57,9 +59,7 @@ function PortfolioHome() {
   useEffect(() => {
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const anchorEasing = (progress: number) =>
-      progress < 0.5
-        ? 4 * progress ** 3
-        : 1 - Math.pow(-2 * progress + 2, 3) / 2;
+      progress < 0.5 ? 4 * progress ** 3 : 1 - Math.pow(-2 * progress + 2, 3) / 2;
     const lenis = new Lenis({
       lerp: 0.16,
       smoothWheel: !prefersReducedMotion,
@@ -122,10 +122,7 @@ function PortfolioHome() {
       if (prefersReducedMotion) {
         cancelAnchorAnimation();
         const startY = window.scrollY;
-        const targetY = Math.max(
-          0,
-          target.getBoundingClientRect().top + startY - offset,
-        );
+        const targetY = Math.max(0, target.getBoundingClientRect().top + startY - offset);
         const startTime = performance.now();
         const duration = 1350;
 
@@ -164,56 +161,12 @@ function PortfolioHome() {
 
   return (
     <>
-      <a className="skip-link" href="#about">
+      <a className="skip-link" href="#projects">
         Skip to content
       </a>
       <main>
         <HeroComposition />
-        <section className="section about-section" id="about" data-reveal>
-          <div className="about-visual">
-            <PortraitPlaceholder compact />
-            <div className="academic-stamp">
-              <span>UIU</span>
-              <p>
-                Computer Science
-                <br />& Engineering
-              </p>
-            </div>
-          </div>
-          <div className="about-copy">
-            <p className="eyebrow">
-              <span className="red-dash" /> A little introduction
-            </p>
-            <h2>
-              A little about
-              <br />
-              what I do<span className="accent">.</span>
-            </h2>
-            <p>
-              I'm a Computer Science student who enjoys exploring the intersection of intelligent
-              systems and software development. Through academic research, coursework, and personal
-              projects, I've worked on machine learning applications, software platforms,
-              hardware-based systems, and technical research.
-            </p>
-            <div className="about-facts">
-              <div>
-                <small>Currently studying at</small>
-                <strong>United International University</strong>
-              </div>
-              <div>
-                <small>Based in</small>
-                <strong>Bangladesh</strong>
-              </div>
-              <div>
-                <small>Expected graduation</small>
-                <strong>2026</strong>
-              </div>
-            </div>
-            <a className="text-link" href="#research">
-              A closer look at my work <Arrow />
-            </a>
-          </div>
-        </section>
+        <LiveProjects />
         <ProjectSections />
         <section className="section skills-section" id="skills" data-reveal>
           <header className="section-header">
@@ -247,6 +200,9 @@ function PortfolioHome() {
           </div>
         </section>
         <ContactSection />
+        <div className="section bottom-info" data-reveal>
+          <InfoWindow />
+        </div>
       </main>
       <footer className="site-footer">
         <a className="wordmark" href="#home">

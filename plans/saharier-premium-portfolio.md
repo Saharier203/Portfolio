@@ -7,6 +7,7 @@ Rebuild the existing portfolio into a distinctive personal website for **Saharie
 Use the supplied reference image as composition and visual-direction inspiration, not as a source of identity, biography, project facts, or assets. The final result must feel personal, editorial, technically credible, and intentionally composed.
 
 Confirmed with the user:
+
 - Keep the existing **React 19 + Vite 8 + TypeScript + Tailwind CSS v4** stack.
 - The name/email/message form will validate input and open a prefilled email draft. It will not claim to send mail from the website.
 - No backend, CMS, database, provider credentials, account system, or messaging storage is needed.
@@ -33,6 +34,7 @@ Out of scope: real email delivery, CMS editing, publishing/deployment, project s
 ## 3. Visual system
 
 ### Palette and surfaces
+
 - Page: deep near-black `#090A09`.
 - Main panels: charcoal `#111311` and `#171917`.
 - Main text: off-white `#F3F0EB`; body text: `#A7AAA3`.
@@ -44,6 +46,7 @@ Out of scope: real email delivery, CMS editing, publishing/deployment, project s
 - Card/window radii: 6–12px. No pill-shaped large containers.
 
 ### Typography and spacing
+
 - Reuse the already wired public Manrope family for bold, tight editorial headings and clean body text.
 - DM Mono only for small research annotations, workflow labels, and project metadata.
 - No oversized italic serif slogans.
@@ -56,6 +59,7 @@ Out of scope: real email delivery, CMS editing, publishing/deployment, project s
 ### A. Overlapping hero stage — `#home`
 
 Desktop:
+
 - Build a real semantic layout, not a screenshot of a site.
 - Main portfolio window occupies roughly 72–78% of the stage and sits slightly left of center, rotated approximately -1 degree.
 - Secondary information window sits toward the upper right, rotated approximately +1.5 degrees and partially behind the main window.
@@ -65,6 +69,7 @@ Desktop:
 - No hidden contact or academic information: secondary content remains readable alongside or below the main window.
 
 Main window:
+
 - Branding: **Saharier / Personal Portfolio**.
 - Navigation: **Home, About, Projects, Research, Contact**.
 - Greeting: **“Hello, I'm Saharier”**.
@@ -76,12 +81,14 @@ Main window:
 - Right-hand portrait slot: editorial image-frame proportions with coral backdrop, restrained outline icon, and explicit **“Portrait placeholder”** label. Keep the asset configurable so a future local portrait can replace it without redesign.
 
 Secondary window:
+
 - Contact: `saharieriqbal0@gmail.com` (`mailto:`), `github.com/Saharier203` (real HTTPS link), **LinkedIn — link coming soon** (text, not a dead link).
 - Areas of interest: Artificial Intelligence; Machine Learning; Software Engineering; Research & Development; Automation.
 - Academic information: United International University; BSc in Computer Science and Engineering; Expected Graduation: 2026; Bangladesh.
 - Small labels and restrained SVG icons, no invented contact details or achievements.
 
 Tablet/mobile:
+
 - Reduce rotation and overlap progressively; at mobile widths use unrotated, stacked full-width windows.
 - Keep the main introduction before the secondary information in DOM and visual order.
 - Portrait slot follows the hero copy; secondary information follows the main window.
@@ -149,6 +156,7 @@ Each project has a short overview and a keyboard-operable expandable project not
 ### G. Skills — `#skills`
 
 Clean typography-based groups, no progress bars, proficiency percentages, “expert” claims, or floating logo cloud:
+
 - **Programming:** Python, Java, JavaScript, C/C++, SQL.
 - **AI & Machine Learning:** YOLOv8, OpenCV, OpenCLIP, Faster-Whisper, vLLM, scikit-learn.
 - **Development:** React, Next.js, Django, HTML, CSS.
@@ -206,12 +214,14 @@ Footer: Saharier, personal portfolio, concise UIU/CSE attribution, and a working
 ## 7. Verification and acceptance
 
 ### Automated/static checks
+
 - Format changed source through the repository formatter: `pnpm format` with the intended changed paths.
 - Run `pnpm build` and `pnpm exec tsc --noEmit`.
 - Check all twelve project titles, required skill groups, profile facts, headings, anchor IDs, and confirmed research technologies.
 - Confirm there are no fake project URLs, fake portraits, omitted section content, old anonymous branding, or obsolete layered theme blocks.
 
 ### Live browser checks
+
 - Test widths approximately 1440, 1024, 768, and 390px.
 - Check visible desktop overlap, readable secondary panel, accurate DOM reading order, mobile stacking, no horizontal overflow, and anchor targets not hidden by navigation.
 - Test hero CTAs, main/category navigation, active state, mobile open/close/Escape, keyboard traversal, and every project disclosure.
@@ -222,6 +232,7 @@ Footer: Saharier, personal portfolio, concise UIU/CSE attribution, and a working
 - Compare composition directly against the supplied reference: layered slightly rotated windows, right portrait area, dark editorial layout, restrained coral accents; no excessive glass, round-card repetition, neon, or floating graphics.
 
 ### Definition of done
+
 - Saharier’s identity and academic facts are consistent throughout.
 - Hero visibly implements the reference-inspired overlapping composition.
 - About, Research & Intelligence, Things I've Built, additional academic work, Skills, and Contact are present and usable.

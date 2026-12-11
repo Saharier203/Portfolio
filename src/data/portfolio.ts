@@ -123,16 +123,47 @@ export const designProjects: Project[] = [
   },
 ];
 
+export type LiveProject = {
+  title: string;
+  context: string;
+  description: string;
+  status: string;
+  url: string;
+  host: string;
+};
+
+export const liveProjects: LiveProject[] = [
+  {
+    title: "প্রস্তুতি — AI Tutor",
+    context: "Board-level learning platform",
+    description: "বোর্ডনির্ভর শিক্ষার্থীদের শেখার প্ল্যাটফর্ম — শিখো বুঝে, এগিয়ে যাও।",
+    status: "In progress",
+    url: "https://aitutor-topaz-five.vercel.app/",
+    host: "aitutor-topaz-five.vercel.app",
+  },
+  {
+    title: "Pizza Delivery",
+    context: "Full-stack web application",
+    description:
+      "Order fresh, hand-tossed pizzas online with a custom pizza builder, secure checkout and live order tracking.",
+    status: "Full stack · Live",
+    url: "https://oibsip-liart.vercel.app/",
+    host: "oibsip-liart.vercel.app",
+  },
+  {
+    title: "প্রস্তুতি — পরীক্ষা প্রস্তুতি",
+    context: "Exam practice & assessment",
+    description:
+      "৬ষ্ঠ–দ্বাদশ শ্রেণির শিক্ষার্থীরা MCQ ও লিখিত পরীক্ষা দিয়ে তাৎক্ষণিক ফল, AI মূল্যায়ন এবং ব্যক্তিগত উন্নতির পরামর্শ পায়।",
+    status: "Frontend only",
+    url: "https://biswash-it-internship.vercel.app/",
+    host: "biswash-it-internship.vercel.app",
+  },
+];
+
 export const skills = {
   "Programming Languages": ["Python", "Java", "JavaScript", "C/C++", "SQL"],
-  "AI/ML & Research": [
-    "YOLOv8",
-    "OpenCV",
-    "OpenCLIP",
-    "Faster-Whisper",
-    "vLLM",
-    "scikit-learn",
-  ],
+  "AI/ML & Research": ["YOLOv8", "OpenCV", "OpenCLIP", "Faster-Whisper", "vLLM", "scikit-learn"],
   "Application Development": ["React", "Next.js", "Django", "HTML", "CSS"],
   "Tools & Platforms": [
     "Git",

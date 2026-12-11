@@ -39,7 +39,11 @@ function ProjectImageLightbox({ image }: { image: FYDPImage }) {
   return (
     <>
       {unavailable ? (
-        <div className="fydp-image-placeholder" role="img" aria-label={`${image.caption} image not supplied`}>
+        <div
+          className="fydp-image-placeholder"
+          role="img"
+          aria-label={`${image.caption} image not supplied`}
+        >
           <span className="mono">IMAGE TO ADD</span>
           <strong>{image.filename}</strong>
         </div>
@@ -94,13 +98,7 @@ function ProjectImageLightbox({ image }: { image: FYDPImage }) {
   );
 }
 
-function ProjectFigure({
-  image,
-  className = "",
-}: {
-  image: FYDPImage;
-  className?: string;
-}) {
+function ProjectFigure({ image, className = "" }: { image: FYDPImage; className?: string }) {
   return (
     <figure className={`fydp-figure ${className}`}>
       <ProjectImageLightbox image={image} />
@@ -449,8 +447,8 @@ function ResearchOutcomes() {
           <h3>Current limitations</h3>
           <p>
             The earlier unseen set contains 5K+ segments from 26 videos, while the larger corpus
-            supports the separate seen-data experiments. The manual-versus-LLM annotation counts
-            and KEEP / DISCARD distribution were not supplied, so they are not inferred.
+            supports the separate seen-data experiments. The manual-versus-LLM annotation counts and
+            KEEP / DISCARD distribution were not supplied, so they are not inferred.
           </p>
         </article>
         <article>
